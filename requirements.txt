@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+sqlalchemy
+psycopg2-binary
+pillow
+opencv-python
+pytesseract
+easyocr
+numpy
